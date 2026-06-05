@@ -1,0 +1,14 @@
+apiVersion: concord.dev/v1
+kind: Framework
+metadata:
+  id: soc2
+  name: SOC 2
+  version: v0.1.0
+  description: "SOC 2 Type II evidence baseline."
+  authors: ["concord-dev"]
+
+spec:
+  control_packs:
+    - source: ghcr.io/concord-dev/concord-controlpack-soc2
+      version: ^v0.1.0
+      reason: "Primary SOC 2 control set"
